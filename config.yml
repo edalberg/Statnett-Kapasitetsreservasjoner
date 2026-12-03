@@ -21,6 +21,11 @@ reports:
   tilknyttet:
     url: "https://app.powerbi.com/view?r=eyJrIjoiNmE3ZDVhMzEtNjgwNi00MDQ2LTkyMDEtNzFmYjU3MDkzNDIyIiwidCI6ImE4ZDYxNDYyLWYyNTItNDRiMi1iZjZhLWQ3MjMxOTYwYzA0MSIsImMiOjh9"
 
+  veiledningsfase:
+    url: "https://app.powerbi.com/view?r=eyJrIjoiZGMyNDg4ZDYtMmFiOS00NjljLTg0MmItYzAyMzk5MDMyOGIzIiwidCI6ImE4ZDYxNDYyLWYyNTItNDRiMi1iZjZhLWQ3MjMxOTYwYzA0MSIsImMiOjh9"
+  oversikt:
+    url: "https://app.powerbi.com/view?r=eyJrIjoiZTE4ODU0OTItYjA1ZC00OTY3LTg1ZjktYmI3MzFmNjNkNmI1IiwidCI6ImE4ZDYxNDYyLWYyNTItNDRiMi1iZjZhLWQ3MjMxOTYwYzA0MSIsImMiOjh9"
+
 # Only rows matching ALL of these filters are included in the change alert.
 # The full (unfiltered) data is still stored in data/, so you can widen this later.
 # Matching is case-insensitive substring on the named column; column names are matched
