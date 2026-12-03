@@ -301,15 +301,73 @@ class PublicReport:
             "modelId": model.get("id"),
         }
         u = f"{self.cluster}/public/reports/querydata?synchronous=true"
-        resp = self.s.post(u, headers=self._headers(), data=json.dumps(body), timeout=180)
         tag = f"{self.name}__{slug(visual['page'])}__{slug(visual['title'])}"
-        if self.debug_dir:
-            (self.debug_dir / f"{tag}__request.json").write_text(json.dumps(body, ensure_ascii=False, indent=1), encoding="utf-8")
-            (self.debug_dir / f"{tag}__response.json").write_text(resp.text, encoding="utf-8")
-        if resp.status_code != 200:
-            raise RuntimeError(f"[{tag}] querydata -> HTTP {resp.status_code}: {resp.text[:400]}")
-        return decode_dsr(resp.json(), q, names)
+        for attempt in range(4):
+            resp = self.s.post(u, headers=self._headers(), data=json.dumps(body), timeout=180)
+            if self.debug_dir:
+                sfx = "" if attempt == 0 else f"__retry{attempt}"
+                (self.debug_dir / f"{tag}{sfx}__request.json").write_text(json.dumps(body, ensure_ascii=False, indent=1), encoding="utf-8")
+                (self.debug_dir / f"{tag}{sfx}__response.json").write_text(resp.text, encoding="utf-8")
+            if resp.status_code != 200:
+                raise RuntimeError(f"[{tag}] querydata -> HTTP {resp.status_code}: {resp.text[:400]}")
+            data = resp.json()
+            err, missing = dsr_error(data)
+            if not err:
+                return decode_dsr(data, q, names)
+            # Statnett sometimes renames/removes a model column that a report filter still uses
+            # (e.g. Saker[Behandles av Statnett], Dec 2026). Drop such filters and retry.
+            dropped = drop_where_on(q, missing) if missing else 0
+            if not dropped:
+                raise RuntimeError(f"[{tag}] querydata error: {err}")
+            log(f"[{tag}] WARNING: model no longer has {missing}; dropped {dropped} filter(s) and retrying")
+        raise RuntimeError(f"[{tag}] querydata still failing after dropping filters")
 
+
+
+def dsr_error(resp: dict) -> tuple[str | None, list[str]]:
+    """Return (message, affected 'Entity[Column]' items) if the data shape holds an odata.error."""
+    try:
+        shapes = resp["results"][0]["result"]["data"]["dsr"].get("DataShapes") or []
+    except (KeyError, IndexError, TypeError, AttributeError):
+        return None, []
+    for sh in shapes:
+        e = sh.get("odata.error")
+        if not e:
+            continue
+        msg = (e.get("message") or {}).get("value") or e.get("code") or "unknown error"
+        items = []
+        for v in e.get("azure:values", []):
+            for m in v.get("additionalMessages", []) or []:
+                items += m.get("AffectedItems", []) or []
+        return msg, items
+    return None, []
+
+
+def drop_where_on(q: dict, items: list[str]) -> int:
+    """Remove Where conditions that reference any of the given 'Entity[Column]' items. Returns count removed."""
+    alias = {f["Name"]: f["Entity"] for f in q.get("From", [])}
+    bad = set(items)
+
+    def refs(node) -> set[str]:
+        out = set()
+        if isinstance(node, dict):
+            col = node.get("Column")
+            if isinstance(col, dict) and "Property" in col:
+                src = ((col.get("Expression") or {}).get("SourceRef") or {}).get("Source")
+                out.add(f"{alias.get(src, src)}[{col['Property']}]")
+            for v in node.values():
+                out |= refs(v)
+        elif isinstance(node, list):
+            for v in node:
+                out |= refs(v)
+        return out
+
+    where = q.get("Where") or []
+    keep = [w for w in where if not (refs(w) & bad)]
+    q["Where"] = keep
+    if not keep:
+        q.pop("Where", None)
+    return len(where) - len(keep)
 
 # --------------------------------------------------------------------------- DSR decoding
 
