@@ -93,7 +93,6 @@
 26/03964,ELB2666,Arendal TRA,Sør Rogaland og Agder,Vindkraft,2026-03-30,2036-01-01,Arne Utne,200
 26/03965,ELB2668,Brokke KRA/TRA,Sør Rogaland og Agder,Vindkraft,2026-03-30,2036-01-01,Arne Utne,100
 26/03983,ELB2766,Halden TRA,"Oslo, Akershus og Østfold",Kjernekraft,2026-04-08,2035-10-01,Karoline Josefine Gudbjerg,1200
-26/04010,ELB2859,Tegneby TRA,"Oslo, Akershus og Østfold",Annen produksjon,2026-04-10,2026-07-01,Karoline Josefine Gudbjerg,10
 26/04049,ELB2737,Rendalen/Rendalen 2 KRA/TRA,Innlandet,Vannkraft,2026-04-15,2032-10-01,Karoline Josefine Gudbjerg,21
 26/04097,ELB3036,Spanne TRA,Bergen og Haugalandet,Annen produksjon,2026-04-22,2028-10-01,Marte Klavenes,7.5
 26/04101,ELB3062,Rød TRA,Telemark og Vestfold,Vindkraft,2026-04-23,2036-01-01,Geir Kåsa,90
@@ -102,7 +101,6 @@
 26/04254,ELB3082,Hemsil 2 KRA/TRA,Hallingdal og Ringerike,Vannkraft,2026-05-12,2030-10-01,Heidi Hellesvik Ringstad,7
 26/04256,ELB1405,Nes Bk TRA,Hallingdal og Ringerike,Vannkraft,2026-05-12,2030-10-01,Heidi Hellesvik Ringstad,9
 26/04259,ELB3227,Adamselv KRA/TRA,Nord,Vindkraft,2026-05-12,2032-07-01,Lars Erik Johansen,170
-26/04267,ELB3085,Frogner TRA,"Oslo, Akershus og Østfold",Annen produksjon,2026-05-13,2026-10-01,Karoline Josefine Gudbjerg,5
 26/04303,ELB3258,Tunnsjødal KRA/TRA,Midt,Vannkraft,2026-05-19,2028-04-01,Christopher Aarnseth Ruud,8
 26/04317,ELB3271,Usta KRA/TRA,Hallingdal og Ringerike,Batteri (innmating),2026-05-22,2026-07-01,Heidi Hellesvik Ringstad,2
 26/04329,ELB3341,Kvænangsbotn KRA/TRA,Nord,Vannkraft,2026-05-26,2030-04-01,Lars Erik Johansen,64.9
@@ -205,3 +203,4 @@
 26/05521,ELB4515,Hasle TRA,"Oslo, Akershus og Østfold",Batteri (innmating),2026-11-26,2027-07-01,Karoline Josefine Gudbjerg,4.9
 26/05541,ELB4982,Surna,Midt,Vindkraft,2026-11-30,2034-04-01,Hans Olav Ween,90
 26/05543,ELB4926,Sylling TRA,Hallingdal og Ringerike,Solkraft,2026-12-01,2027-01-01,Heidi Hellesvik Ringstad,5.5
+26/05566,ELB4898,Kristiansand TRA,Sør Rogaland og Agder,Batteri (innmating),2026-12-03,2028-10-01,Arne Utne,50
