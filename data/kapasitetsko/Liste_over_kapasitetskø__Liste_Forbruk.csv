@@ -155,7 +155,6 @@
 25/03034,ELB1421,Hasle TRA,"Oslo, Akershus og Østfold",Elvia As,NE Investment AS,Datasenter,2026-03-19,2027-01-01,Karoline Josefine Gudbjerg,24
 26/03066,ELB1671,Dale TRA,Bergen og Haugalandet,BKK AS,Asp Eiendom AS,Datasenter,2026-06-16,2026-01-01,Marte Klavenes,10
 26/03073,ELB1687,Kjelland TRA,Sør Rogaland og Agder,Lnett AS,PELAGIA AS,Industri,2026-08-19,2029-01-01,Arne Utne,6.3
-26/03076,ELB1844,Hof TRA,Telemark og Vestfold,Lede AS,Norgips Norge AS,Industri,2026-01-05,2026-12-31,Geir Kåsa,7
 26/03096,ELB1673,Surna,Midt,Mellom AS,SALFJORD AS,Datasenter,2026-02-08,2028-04-01,Hans Olav Ween,90
 26/03099,ELB1700,Viklandet TRA,Midt,Mellom AS,MAGNORA SCALE AVERØYA AS,Datasenter,2026-03-25,2028-01-01,Hans Olav Ween,94
 26/03114,ELB1824,Rød TRA,Telemark og Vestfold,Lede AS,Flekskraft AS,Annet forbruk,2024-11-14,2026-03-07,Geir Kåsa,20
@@ -234,6 +233,7 @@
 26/04604,ELB3665,Borgund KRA/TRA,Hallingdal og Ringerike,Sygnir AS,HÅBAKKEN NÆRINGSPARK AS,Datasenter,2026-07-13,2027-10-01,Hans Olav Ween,4
 26/04628,,Balsfjord TRA,Nord,Nordkraft Industrinett,Nscale Norway AS,Datasenter,2026-06-29,2029-10-29,Lars Erik Johansen,200
 26/04651,ELB3733,Fåberg TRA,Innlandet,Elvia As,FORSVARSBYGG,Industri,2026-07-02,2026-10-01,Karoline Josefine Gudbjerg,2
+26/04796,ELB3737,Fana Transformatorstasjon TRA,Bergen og Haugalandet,BKK AS,VESTLAND FYLKESKOMMUNE SKYSS,Transport,2026-12-02,2029-10-01,Marte Klavenes,5
 26/04815,ELB3821,Halden TRA,"Oslo, Akershus og Østfold",Elvia As,Aneo AS,Batteri (uttak),2026-09-30,2028-07-01,Karoline Josefine Gudbjerg,16
 26/04829,ELB3949,Hasle TRA,"Oslo, Akershus og Østfold",Elvia As,Cowi AS,Annet forbruk,2026-09-29,2029-04-01,Karoline Josefine Gudbjerg,2.2
 26/04860,ELB4029,Vinje KRA,Telemark og Vestfold,Telemark Nett AS,BIFROST EDGE AS,Datasenter,2026-10-14,2028-10-01,Geir Kåsa,59
