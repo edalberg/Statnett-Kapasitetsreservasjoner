@@ -19,7 +19,6 @@
 21/00222,ELB2540,Fortun KRA/TRA,Sogn og Sunnmøre,NO5,Linja AS,Hydro Aluminium AS,Industri,2019-02-17,2026-06-29,Hans Olav Ween,26
 21/00223,,Høyanger TRA,Sogn og Sunnmøre,NO3,Linja AS,Hydro Aluminium AS,Industri,2018-08-21,2026-11-29,Hans Olav Ween,3
 21/00233,,Kvandal TRA,Nord,NO4,Nordkraft Industrinett,Nscale Norway AS,Datasenter,2021-04-28,2026-11-30,Lars Erik Johansen,230
-21/00247,,Kvinesdal TRA,Sør Rogaland og Agder,NO2,Alcoa Norway AS,Aker BP ASA,Petroleum,2019-12-02,2026-06-29,Arne Utne,45
 21/00279,ELB1496,Hyggevatn TRA,Nord,NO4,Equinor Asa,Equinor Asa,Petroleum,2019-04-03,2029-06-29,Lars Erik Johansen,350
 21/00283,ELB1543,Kårstø TRA,Bergen og Haugalandet,NO2,Gassco AS,Gassco AS,Petroleum,2019-05-15,2029-12-30,Marte Klavenes,10
 21/00289,ELB1571,Kristiansand TRA,Sør Rogaland og Agder,NO2,N01 Utilities AS,N01 Utilities AS,Datasenter,2023-01-22,2028-06-29,Arne Utne,300
@@ -154,7 +153,7 @@
 24/01882,ELB669,Ertsmyra TS TRA,Sør Rogaland og Agder,NO2,Glitre Nett AS,Tonstad Datapark AS,Datasenter,2025-09-29,2031-06-29,Arne Utne,300
 24/01886,ELB1789,Rjukan TRA,Telemark og Vestfold,NO2,Lede AS,Statkraft,Annet forbruk,2025-02-12,2030-09-29,Geir Kåsa,8
 24/01894,ELB1058,Ringerike TRA,Hallingdal og Ringerike,NO1,Glitre Nett AS,ATNORTH AS,Datasenter,2025-10-09,2032-12-30,Heidi Hellesvik Ringstad,30
-24/01904,ELB132,Frogner TRA,"Oslo, Akershus og Østfold",NO1,Elvia As,Coop Norge SA,Transport,2026-03-05,2026-12-30,Karoline Josefine Gudbjerg,5
+24/01904,ELB132,Frogner TRA,"Oslo, Akershus og Østfold",NO1,Elvia As,Coop Norge SA,Transport,2026-03-05,2026-12-30,Karoline Josefine Gudbjerg,3
 24/01915,ELB762,Kilbotn TRA,Nord,NO4,Noranett AS,Nordic Bioenergy AS,Industri,2026-09-16,2027-02-28,Lars Erik Johansen,4.99
 25/01925,ELB2215,Rana KRA/TRA,Helgeland og Salten,NO4,Linea AS,Freyr / T1 Energy,Datasenter,,2027-12-31,Ingvild Grøtterud Birkeland,50
 25/01986,ELB766,Narvik TRA,Nord,NO4,Noranett AS,Narvikfjellet Allmen AS,Industri,2025-08-20,2028-01-31,Lars Erik Johansen,8.5
@@ -187,7 +186,7 @@
 25/02503,,Kobbvatnet TRA,Helgeland og Salten,NO4,Kystnett As,STATENS VEGVESEN,Transport,2022-11-13,2028-12-31,Ingvild Grøtterud Birkeland,3.5
 25/02504,,Kobbvatnet TRA,Helgeland og Salten,NO4,Kystnett As,TQC AS,Industri,2022-09-27,2028-06-30,Ingvild Grøtterud Birkeland,7
 25/02513,ELB677,Kristiansand TRA,Sør Rogaland og Agder,NO2,Glitre Nett AS,Kristiansand havn,Transport,2026-08-23,2029-12-31,Arne Utne,17
-25/02514,elb676,Kristiansand TRA,Sør Rogaland og Agder,NO2,Glitre Nett AS,Å Energi Varme,Annet forbruk,2026-05-21,2026-10-31,Arne Utne,15
+25/02514,ELB676,Kristiansand TRA,Sør Rogaland og Agder,NO2,Glitre Nett AS,Å ENERGI VARME AS,Annet forbruk,2026-05-21,2026-10-31,Arne Utne,15
 25/02523,ELB832,Spanne TRA,Bergen og Haugalandet,NO2,Fagne AS,ATNORTH AS,Datasenter,2026-03-27,2028-03-31,Marte Klavenes,120
 25/02544,ELB875,Nye Stokmarknes transformatorstasjon TRA,Nord,NO4,Noranett AS,AVINOR AS,Transport,2026-03-04,2030-09-30,Lars Erik Johansen,2.8
 25/02588,ELB892,Nye Stokmarknes transformatorstasjon TRA,Nord,NO4,Noranett AS,STOKMARKNES MILJØHAVN AS,Annet forbruk,2026-03-04,2026-09-30,Lars Erik Johansen,3
