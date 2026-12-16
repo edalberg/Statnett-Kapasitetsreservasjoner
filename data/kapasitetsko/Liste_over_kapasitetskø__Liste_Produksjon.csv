@@ -113,6 +113,8 @@
 26/03514,ELB2324,Ertsmyra TS TRA,Sør Rogaland og Agder,Glitre Nett AS,Uncap AS,Batteri (innmating),2026-05-28,2029-01-01,Arne Utne,150
 26/03519,ELB2280,Saurdal KRA/TRA,Bergen og Haugalandet,Fagne AS,Uncap AS,Annen produksjon,2026-03-02,2028-10-01,Marte Klavenes,80
 26/03641,ELB2314,Åsen transformatorstasjon - Ny Åsen Stasjon TRA,Bergen og Haugalandet,Fagne AS,Sunnhordland Kraftlag AS,Vannkraft,2026-10-09,2030-01-01,Marte Klavenes,9.9
+26/03678,ELB2372,Vang TRA,Innlandet,Elvia As,Elvia AS,Annen produksjon,2026-06-05,2026-10-01,Karoline Josefine Gudbjerg,4.9
+26/03680,ELB2366,Rendalen/Rendalen 2 KRA/TRA,Innlandet,Elvia As,Elvia AS,Annen produksjon,2026-06-05,2026-10-01,Karoline Josefine Gudbjerg,4.9
 26/03727,ELB2572,Usta KRA/TRA,Hallingdal og Ringerike,Føie,Hafslund Kraft AS,Vannkraft,2026-07-02,2035-04-01,Heidi Hellesvik Ringstad,115
 26/03730,ELB2590,Snilldal Transformatorstasjon TRA,Midt,Tensio AS,STATKRAFT ENERGI AS,Vindkraft,2026-05-19,2030-10-01,Christopher Aarnseth Ruud,35
 26/03747,ELB2600,Grenland TRA,Telemark og Vestfold,Lede AS,DE NETT AS,Solkraft,2026-05-20,2028-07-01,Geir Kåsa,20
@@ -123,10 +125,13 @@
 26/04012,ELB2920,Borgund KRA/TRA,Hallingdal og Ringerike,Sygnir AS,SMÅKRAFT AS,Vannkraft,2026-02-25,2029-10-01,Hans Olav Ween,8.5
 26/04060,ELB2913,Samnanger TRA,Bergen og Haugalandet,BKK AS,MOBERG ENERGI AS,Vannkraft,2026-09-15,2029-04-01,Marte Klavenes,6.2
 26/04102,ELB3013,Grenland TRA,Telemark og Vestfold,Lede AS,VESTMAR NETT AS,Vindkraft,2026-08-26,2033-10-01,Geir Kåsa,80
+26/04217,ELB3177,Vang TRA,Innlandet,Elvia As,Karmsund Group AS,Annen produksjon,2026-06-17,2027-01-01,Karoline Josefine Gudbjerg,2.5
 26/04236,ELB3120,Follo TRA,"Oslo, Akershus og Østfold",Elvia As,Karmsund Group AS,Annen produksjon,2026-08-03,2027-07-01,Karoline Josefine Gudbjerg,25
 26/04343,ELB3347,Kristiansand TRA,Sør Rogaland og Agder,Glitre Nett AS,KRISTIANSAND HAVN IKS,Batteri (innmating),2026-09-07,2030-01-01,Arne Utne,30
 26/04392,ELB3225,Vågåmo TRA,Innlandet,Fjellnett As,BLÅFALL AS,Vannkraft,2026-10-26,2028-07-01,Karoline Josefine Gudbjerg,7.3
 26/04661,ELB3753,Aurland 2 KRA/TRA,Hallingdal og Ringerike,Sygnir AS,AURLAND ENERGIVERK AS,Vannkraft,2026-09-24,2027-10-01,Hans Olav Ween,3.5
 26/04739,ELB3757,Namsos TRA,Midt,Tensio AS,ALBERT COLLETT,Batteri (innmating),2026-09-15,2026-10-01,Christopher Aarnseth Ruud,4
+26/04760,ELB3793,Nesflaten/Suldal 1 og 2 KRA,Bergen og Haugalandet,Fagne AS,LYSE KRAFT DA,Vannkraft,2026-12-11,2035-04-01,Marte Klavenes,9.2
 26/04788,ELB3873,Rendalen/Rendalen 2 KRA/TRA,Innlandet,Røros E-Verk Nett As,REN RØROS BATTERI AS,Batteri (innmating),2026-02-16,2026-10-01,Karoline Josefine Gudbjerg,4.9
 26/04841,ELB3938,Flesaker TRA,Telemark og Vestfold,MIDTNETT AS,Napop AS,Solkraft,2026-10-16,2027-04-01,Heidi Hellesvik Ringstad,5.3
+26/05371,ELB4803,Leirdøla (LEX) TRA,Sogn og Sunnmøre,Sygnir AS,STATKRAFT ENERGI AS,Vannkraft,2026-12-11,2033-01-01,Hans Olav Ween,30
