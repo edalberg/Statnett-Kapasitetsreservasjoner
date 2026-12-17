@@ -1,7 +1,6 @@
 ﻿Statnett saksnr.,Tilko saksnr.,Stasjon for tilknytning i transmisjonsnettet,Områdeplan,Statnetts kunde,Sluttkunde,Næringstype,Dato - moden søknad fra sluttkunde,Dato - Ønsket tilknytning,Kunde og tilknytningsansvarlig,Kapasitet i kø (MW)
 21/00093,ELB19,Varangerbotn TRA,Nord,Barents Nett As,Aker Solution og Varanger Kraft Hydrogen,Hydrogen/ammoniakk,2024-01-23,2030-01-30,Lars Erik Johansen,177
 21/00098,ELB1788,Tveiten TRA,Telemark og Vestfold,Lede AS,GREEN MOUNTAIN HOLDINGS AS,Datasenter,2022-12-14,2027-03-30,Geir Kåsa,20
-21/00100,ELB1539,Samnanger TRA,Bergen og Haugalandet,Aker BP ASA,Aker BP,Petroleum,2021-06-10,2025-12-31,Marte Klavenes,10
 21/00426,ELB664,Arendal TRA,Sør Rogaland og Agder,Glitre Nett AS,Biozin Holding AS,Industri,2025-05-29,2027-12-30,Arne Utne,65
 21/00473,ELB85,Marka TRA,Helgeland og Salten,Linea AS,Gen2 energy,Hydrogen/ammoniakk,2022-10-30,2031-12-31,Ingvild Grøtterud Birkeland,500
 22/00602,ELB1426,Rød TRA,Telemark og Vestfold,WS Computing AS,WS Computing AS,Datasenter,2022-03-29,2025-03-31,Geir Kåsa,480
@@ -135,6 +134,7 @@
 25/02765,ELB964,Halden TRA,"Oslo, Akershus og Østfold",Elvia As,Storespeed AS,Datasenter,2026-08-04,2026-10-01,Karoline Josefine Gudbjerg,5
 25/02772,ELB988,Hasle TRA,"Oslo, Akershus og Østfold",Elvia As,Uncap AS,Annet forbruk,2026-01-22,2028-04-01,Karoline Josefine Gudbjerg,90
 25/02791,ELB1039,Nedre Røssåga KRA/TRA,Helgeland og Salten,Linea AS,Aker Nscale AS,Datasenter,2025-12-10,2029-10-01,Ingvild Grøtterud Birkeland,750
+25/02829,ELB1396,Bærheim TRA,Sør Rogaland og Agder,Lnett AS,LYSE NEO AS,Annet forbruk,2026-11-17,2027-07-01,Arne Utne,7.5
 25/02858,ELB1453,Grenland TRA,Telemark og Vestfold,Skagerak Kraft AS,Skagerak Kraft AS,Annet forbruk,2026-03-27,2036-04-01,Geir Kåsa,500
 25/02859,ELB1447,Rjukan TRA,Telemark og Vestfold,Statkraft Energi As,STATKRAFT ENERGI AS,Annet forbruk,2025-03-10,2034-12-30,Geir Kåsa,900
 25/02860,ELB1449,Rjukan TRA,Telemark og Vestfold,Statkraft Energi As,STATKRAFT ENERGI AS,Annet forbruk,2025-10-29,2034-10-01,Geir Kåsa,140
