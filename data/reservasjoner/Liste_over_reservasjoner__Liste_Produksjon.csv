@@ -52,6 +52,7 @@
 23/01242,ELB1814,Tveiten TRA,Telemark og Vestfold,NO2,Lede AS,Differ Energy AS,Solkraft,2024-02-12,2028-06-29,Geir Kåsa,5.5
 23/01243,ELB1783,Tveiten TRA,Telemark og Vestfold,NO2,Lede AS,Differ Energy AS,Solkraft,2024-11-20,2028-09-29,Geir Kåsa,10
 23/01247,ELB1871,Tveiten TRA,Telemark og Vestfold,NO2,Lede AS,Aneo Renewables Norway,Solkraft,2024-02-12,2027-12-30,Geir Kåsa,13
+23/01308,ELB1550,Røldal KRA/TRA,Bergen og Haugalandet,NO2,Lyse Kraft DA,LYSE KRAFT DA,Vannkraft,2026-12-17,2035-06-30,Marte Klavenes,418
 23/01339,ELB199,Vang TRA,Innlandet,NO1,Elvia As,Solgrid AS,Solkraft,2026-01-22,2026-09-29,Karoline Josefine Gudbjerg,7
 23/01388,ELB803,Hasle TRA,"Oslo, Akershus og Østfold",NO1,Elvia As,Landinfra Energy Norway AS,Solkraft,2025-06-17,2028-06-04,Karoline Josefine Gudbjerg,165
 23/01390,ELB147,Frogner TRA,"Oslo, Akershus og Østfold",NO1,Elvia As,Glomma Kraftproduksjon AS,Vannkraft,2025-08-22,2029-03-30,Karoline Josefine Gudbjerg,7
@@ -143,7 +144,6 @@
 25/02510,ELB824,Sima KRA/TRA,Bergen og Haugalandet,NO5,Indre Hordaland Kraftnett AS,SMÅKRAFT AS,Vannkraft,2026-08-30,2028-09-30,Marte Klavenes,5.7
 25/02511,ELB823,Evanger KRA/TRA,Bergen og Haugalandet,NO5,Indre Hordaland Kraftnett AS,SMÅKRAFT AS,Vannkraft,2026-08-27,2028-09-30,Marte Klavenes,5.32
 25/02549,ELB827,Mauranger KRA/TRA,Bergen og Haugalandet,NO5,Fagne AS,SMÅKRAFT AS,Vannkraft,2026-06-12,2029-03-31,Marte Klavenes,9.8
-25/02678,ELB2296,Grenland TRA,Telemark og Vestfold,NO2,Lede AS,Differ Energy AS,Solkraft,2026-02-17,2029-12-31,Geir Kåsa,25
 25/02764,ELB1052,Ertsmyra TS TRA,Sør Rogaland og Agder,NO2,Glitre Nett AS,CAPTIVA ENERGI AS,Vannkraft,2026-05-04,2034-06-30,Arne Utne,5.8
 25/02783,ELB1131,Kristiansand TRA,Sør Rogaland og Agder,NO2,Glitre Nett AS,Geisli Energi AS,Solkraft,2026-09-21,2031-12-31,Arne Utne,46.6
 25/02786,ELB1130,Flesaker TRA,Telemark og Vestfold,NO1,Glitre Nett AS,HAFSLUND MAGNORA SOL AS,Solkraft,2026-06-22,2030-09-29,Heidi Hellesvik Ringstad,25
@@ -159,4 +159,5 @@
 26/04119,ELB2982,Dale TRA,Bergen og Haugalandet,NO5,BKK AS,NJORD ENERGI HOLDING AS,Vannkraft,2026-07-02,2028-12-31,Marte Klavenes,7
 26/04120,ELB2886,Dalekvam TRA,Bergen og Haugalandet,NO5,Eviny Fornybar AS,Eviny Fornybar AS,Vannkraft,2026-09-28,2033-12-31,Marte Klavenes,355
 26/04639,ELB3730,Moskog TRA,Sogn og Sunnmøre,NO3,BKK AS,Gårdskraft AS,Vannkraft,2026-10-21,2028-12-28,Hans Olav Ween,0.8
-26/05416,ELB4861,Rendalen/Rendalen 2 KRA/TRA,Innlandet,NO1,Røros E-Verk Nett As,REN RØROS BATTERI AS,Batteri (innmating),2026-11-12,2026-10-01,Karoline Josefine Gudbjerg,0.99
+26/04891,ELB3790,Nesflaten/Suldal 1 og 2 KRA,Bergen og Haugalandet,NO2,Fagne AS,LYSE KRAFT DA,Vannkraft,2026-12-17,2035-06-30,Marte Klavenes,165
+26/04893,ELB3791,Nesflaten/Suldal 1 og 2 KRA,Bergen og Haugalandet,NO2,Fagne AS,LYSE KRAFT DA,Vannkraft,,2035-06-30,Marte Klavenes,115

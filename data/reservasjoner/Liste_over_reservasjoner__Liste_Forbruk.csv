@@ -110,6 +110,7 @@
 23/01370,ELB1056,Ringerike TRA,Hallingdal og Ringerike,NO1,Glitre Nett AS,Green Mountain AS,Datasenter,2024-09-25,2027-09-29,Heidi Hellesvik Ringstad,18.5
 23/01371,ELB291,Frogner TRA,"Oslo, Akershus og Østfold",NO1,Elvia As,Ruter AS,Transport,2025-04-25,2028-09-29,Karoline Josefine Gudbjerg,6
 23/01372,ELB112,Frogner TRA,"Oslo, Akershus og Østfold",NO1,Elvia As,SI OSL 03.2 AS,Datasenter,2025-10-13,2033-06-29,Karoline Josefine Gudbjerg,32
+23/01393,ELB1552,Røldal KRA/TRA,Bergen og Haugalandet,NO2,Lyse Kraft DA,LYSE KRAFT DA,Annet forbruk,2026-12-17,2035-06-30,Marte Klavenes,418
 23/01400,ELB148,Frogner TRA,"Oslo, Akershus og Østfold",NO1,Elvia As,ATNORTH AS,Datasenter,2025-10-13,2029-12-30,Karoline Josefine Gudbjerg,50
 23/01412,ELB740,Kollsnes KRA/TRA,Bergen og Haugalandet,NO5,BKK AS,H2 Production AS,Hydrogen/ammoniakk,2024-03-19,2028-12-31,Marte Klavenes,9
 23/01413,ELB732,Lindås transformatorstasjon TRA,Bergen og Haugalandet,NO5,BKK AS,SkiGA AS Org. Nr. 929 597311,Hydrogen/ammoniakk,2024-03-19,2028-06-30,Marte Klavenes,130
@@ -213,3 +214,4 @@
 26/03741,ELB2555,AY KVITFOSSEN TRA,Nord,NO4,Elmea AS,POLARFEED AS,Annet forbruk,2026-09-16,2028-03-30,Lars Erik Johansen,4.99
 26/04078,ELB1051,Skjomen KRA,Nord,NO4,Noranett AS,FRANZEFOSS MINERALS AS,Industri,2026-08-13,2026-05-04,Lars Erik Johansen,4.3
 26/04875,ELB3321,Hinnøy,Nord,NO4,Noranett AS,NorthSafe AS,Datasenter,2024-03-20,2027-05-31,Lars Erik Johansen,5
+26/04892,ELB3792,Nesflaten/Suldal 1 og 2 KRA,Bergen og Haugalandet,NO2,Fagne AS,LYSE KRAFT DA,Pumpekraftverk,2026-12-17,2035-06-30,Marte Klavenes,115
