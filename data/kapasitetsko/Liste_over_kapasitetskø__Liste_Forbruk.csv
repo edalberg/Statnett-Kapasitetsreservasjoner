@@ -43,10 +43,10 @@
 24/01604,ELB1213,Klæbu TRA,Midt,Tensio AS,Trøndelag Fylkeskommune,Transport,2024-02-27,2029-03-01,Christopher Aarnseth Ruud,15
 24/01621,ELB1198,Klæbu TRA,Midt,Tensio AS,LUNERA ENERGI AS,Industri,2024-04-09,2030-07-01,Christopher Aarnseth Ruud,12
 24/01634,ELB1205,Snilldal Transformatorstasjon TRA,Midt,Tensio AS,BEWI EPS Norway AS,Oppdrettsnæring,2024-03-01,2024-12-31,Christopher Aarnseth Ruud,3
-24/01643,ELB115,Minne TRA,Innlandet,Elvia As,Stormvind AS,Annet forbruk,2024-12-05,2026-06-29,Karoline Josefine Gudbjerg,20
+24/01643,ELB115,Minne TRA,Innlandet,Elvia As,Stormvind AS,Batteri (uttak),2024-12-05,2026-06-29,Karoline Josefine Gudbjerg,20
 24/01646,ELB118,Sogn TRA,"Oslo, Akershus og Østfold",Elvia As,Nydalen Energi AS,Annet forbruk,2024-11-26,2025-09-29,Karoline Josefine Gudbjerg,15
 24/01661,ELB1162,Eidum TRA,Midt,Tensio AS,Verne Norway AS,Datasenter,2024-06-14,2027-12-31,Christopher Aarnseth Ruud,180
-24/01670,ELB274,Vang TRA,Innlandet,Elvia As,Stormvind AS,Annet forbruk,2024-08-18,2026-03-30,Karoline Josefine Gudbjerg,20
+24/01670,ELB274,Vang TRA,Innlandet,Elvia As,Stormvind AS,Batteri (uttak),2024-08-18,2026-03-30,Karoline Josefine Gudbjerg,20
 24/01708,ELB2123,Ålfoten TRA,Sogn og Sunnmøre,Linja AS,Nordfjord Havn IKS,Transport,2024-06-04,2026-06-01,Hans Olav Ween,12
 24/01718,ELB2337,Ørskog TRA,Sogn og Sunnmøre,Linja AS,Pharma Marine AS,Industri,2024-06-14,2028-01-30,Hans Olav Ween,7
 24/01723,ELB465,Kjelland TRA,Sør Rogaland og Agder,Lnett AS,Sirevåg Aqua AS,Oppdrettsnæring,2024-03-20,2028-08-01,Arne Utne,10
@@ -103,7 +103,7 @@
 25/02292,ELB1423,Vinje KRA,Telemark og Vestfold,Telemark Nett AS,BIFROST EDGE AS,Datasenter,2025-08-24,2026-12-14,Geir Kåsa,40
 25/02293,ELB672,Arendal TRA,Sør Rogaland og Agder,Glitre Nett AS,BIFROST EDGE AS,Datasenter,2026-03-08,2027-06-30,Arne Utne,285
 25/02301,ELB437,Vardal TRA,Innlandet,Elvia As,Nammo Raufoss AS,Industri,2024-10-30,2026-01-01,Karoline Josefine Gudbjerg,1
-25/02303,ELB1196,Aura KRA/TRA,Midt,Tensio AS,Driva Kraft DA,Annet forbruk,2026-03-13,2032-01-01,Hans Olav Ween,100
+25/02303,ELB1196,Aura KRA/TRA,Midt,Tensio AS,Driva Kraft DA,Pumpekraftverk,2026-03-13,2032-01-01,Hans Olav Ween,100
 25/02362,ELB571,Nedre Røssåga KRA/TRA,Helgeland og Salten,Linea AS,Aker Nscale AS,Datasenter,2025-10-20,2028-07-01,Ingvild Grøtterud Birkeland,250
 25/02389,ELB674,Arendal TRA,Sør Rogaland og Agder,Glitre Nett AS,Bulk Data Center AS,Datasenter,2025-09-04,2028-12-31,Arne Utne,150
 25/02405,ELB514,Arna Transformatorstasjon TRA,Bergen og Haugalandet,BKK AS,ARCEM DC 12 AS,Datasenter,2026-06-18,2028-04-01,Marte Klavenes,130
@@ -115,7 +115,7 @@
 25/02563,ELB653,Furuset TRA,"Oslo, Akershus og Østfold",Elvia As,S Lauritzen & Co AS,Transport,2025-11-09,2025-10-01,Karoline Josefine Gudbjerg,1.6
 25/02567,ELB858,Lyse TRA,Sør Rogaland og Agder,Lnett AS,LYSE KRAFT DA,Batteri (uttak),2026-05-20,2026-10-01,Arne Utne,35
 25/02600,ELB689,Moskog TRA,Sogn og Sunnmøre,BKK AS,TITAN GROUP AS,Datasenter,2025-11-26,2026-10-01,Hans Olav Ween,80
-25/02601,ELB707,Frogner TRA,"Oslo, Akershus og Østfold",Elvia As,Pyur Energy AS,Annet forbruk,2026-02-17,2027-10-01,Karoline Josefine Gudbjerg,11
+25/02601,ELB707,Frogner TRA,"Oslo, Akershus og Østfold",Elvia As,Pyur Energy AS,Batteri (uttak),2026-02-17,2027-10-01,Karoline Josefine Gudbjerg,11
 25/02605,ELB731,Moskog TRA,Sogn og Sunnmøre,BKK AS,ARCEM DC 16 AS,Datasenter,2026-03-19,2029-10-01,Hans Olav Ween,40
 25/02609,ELB2941,Hove KRA/TRA,Bergen og Haugalandet,Sygnir AS,Vangsnes Utvikling AS,Datasenter,2026-05-18,2032-04-01,Hans Olav Ween,120
 25/02612,ELB946,Vardal TRA,Innlandet,Elvia As,Nammo Raufoss AS,Industri,2026-02-10,2028-04-01,Karoline Josefine Gudbjerg,2
@@ -130,17 +130,17 @@
 25/02719,ELB1191,Orkdal TRA,Midt,Tensio AS,NPG HOLDING AS,Datasenter,2026-07-06,2027-10-01,Christopher Aarnseth Ruud,30
 25/02721,ELB1176,Tunnsjødal KRA/TRA,Midt,Tensio AS,JOMA GRUVER AS,Industri,2025-12-19,2028-01-01,Christopher Aarnseth Ruud,4.6
 25/02765,ELB964,Halden TRA,"Oslo, Akershus og Østfold",Elvia As,Storespeed AS,Datasenter,2026-08-04,2026-10-01,Karoline Josefine Gudbjerg,5
-25/02772,ELB988,Hasle TRA,"Oslo, Akershus og Østfold",Elvia As,Uncap AS,Annet forbruk,2026-01-22,2028-04-01,Karoline Josefine Gudbjerg,90
+25/02772,ELB988,Hasle TRA,"Oslo, Akershus og Østfold",Elvia As,Uncap AS,Batteri (uttak),2026-01-22,2028-04-01,Karoline Josefine Gudbjerg,90
 25/02791,ELB1039,Nedre Røssåga KRA/TRA,Helgeland og Salten,Linea AS,Aker Nscale AS,Datasenter,2025-12-10,2029-10-01,Ingvild Grøtterud Birkeland,750
 25/02829,ELB1396,Bærheim TRA,Sør Rogaland og Agder,Lnett AS,LYSE NEO AS,Annet forbruk,2026-11-17,2027-07-01,Arne Utne,7.5
-25/02858,ELB1453,Grenland TRA,Telemark og Vestfold,Skagerak Kraft AS,Skagerak Kraft AS,Annet forbruk,2026-03-27,2036-04-01,Geir Kåsa,500
-25/02859,ELB1447,Rjukan TRA,Telemark og Vestfold,Statkraft Energi As,STATKRAFT ENERGI AS,Annet forbruk,2025-03-10,2034-12-30,Geir Kåsa,900
-25/02860,ELB1449,Rjukan TRA,Telemark og Vestfold,Statkraft Energi As,STATKRAFT ENERGI AS,Annet forbruk,2025-10-29,2034-10-01,Geir Kåsa,140
+25/02858,ELB1453,Grenland TRA,Telemark og Vestfold,Skagerak Kraft AS,Skagerak Kraft AS,Pumpekraftverk,2026-03-27,2036-04-01,Geir Kåsa,500
+25/02859,ELB1447,Rjukan TRA,Telemark og Vestfold,Statkraft Energi As,STATKRAFT ENERGI AS,Pumpekraftverk,2025-03-10,2034-12-30,Geir Kåsa,900
+25/02860,ELB1449,Rjukan TRA,Telemark og Vestfold,Statkraft Energi As,STATKRAFT ENERGI AS,Pumpekraftverk,2025-10-29,2034-10-01,Geir Kåsa,140
 25/02869,ELB1090,Arendal TRA,Sør Rogaland og Agder,Glitre Nett AS,ERNST & YOUNG AS,Industri,2026-03-03,2027-04-01,Arne Utne,7
 25/02881,ELB1432,Bærheim TRA,Sør Rogaland og Agder,Lnett AS,LYSE NEO AS,Annet forbruk,2026-03-06,2027-10-01,Arne Utne,1.1
 25/02889,ELB1228,Kvinesdal TRA,Sør Rogaland og Agder,Glitre Nett AS,Uncap AS,Batteri (uttak),2025-09-21,2028-03-30,Arne Utne,120
 25/02906,ELB1384,Bjerkreim TRA,Sør Rogaland og Agder,Lnett AS,EWZ MÅKAKNUTEN VIND AS,Batteri (uttak),2026-01-06,2026-01-01,Arne Utne,7
-25/02934,ELB1864,Tveiten TRA,Telemark og Vestfold,Lede AS,Flekskraft AS,Annet forbruk,2025-11-06,2029-09-29,Geir Kåsa,30
+25/02934,ELB1864,Tveiten TRA,Telemark og Vestfold,Lede AS,Flekskraft AS,Batteri (uttak),2025-11-06,2029-09-29,Geir Kåsa,30
 25/02965,ELB1326,Kristiansand TRA,Sør Rogaland og Agder,Glitre Nett AS,SOLKRAFT SØR AS,Batteri (uttak),2026-03-06,2026-04-01,Arne Utne,10
 25/02981,ELB1588,Aurland 3 KRA/TRA,Hallingdal og Ringerike,Hafslund Kraft As,Hafslund Kraft AS,Pumpekraftverk,2025-04-23,2032-12-31,Hans Olav Ween,125
 25/02982,ELB1351,Moskog TRA,Sogn og Sunnmøre,BKK AS,BUE SALMON AS,Oppdrettsnæring,2025-03-13,2031-01-01,Hans Olav Ween,20
@@ -149,14 +149,14 @@
 25/03021,ELB1617,Lindås transformatorstasjon TRA,Bergen og Haugalandet,BKK AS,BW VELORA SKIPAVIKA DIGITAL SIKKERHET AS,Datasenter,2026-02-13,2028-01-01,Marte Klavenes,50
 25/03023,ELB1593,Ringerike TRA,Hallingdal og Ringerike,Glitre Nett AS,TikTok Norway AS,Datasenter,2026-07-10,2031-01-01,Heidi Hellesvik Ringstad,135
 25/03026,ELB1589,Strinda TRA,Midt,Tensio AS,LUNERA ENERGI AS,Annet forbruk,2026-01-13,2028-01-01,Christopher Aarnseth Ruud,8
-25/03032,ELB1301,Fåberg TRA,Innlandet,Elvia As,Pyur Energy AS,Annet forbruk,2026-02-17,2028-10-01,Karoline Josefine Gudbjerg,11.1
+25/03032,ELB1301,Fåberg TRA,Innlandet,Elvia As,Pyur Energy AS,Batteri (uttak),2026-02-17,2028-10-01,Karoline Josefine Gudbjerg,11.1
 25/03034,ELB1421,Hasle TRA,"Oslo, Akershus og Østfold",Elvia As,NE Investment AS,Datasenter,2026-03-19,2027-01-01,Karoline Josefine Gudbjerg,24
 26/03066,ELB1671,Dale TRA,Bergen og Haugalandet,BKK AS,Asp Eiendom AS,Datasenter,2026-06-16,2026-01-01,Marte Klavenes,10
 26/03073,ELB1687,Kjelland TRA,Sør Rogaland og Agder,Lnett AS,PELAGIA AS,Industri,2026-08-19,2029-01-01,Arne Utne,6.3
 26/03096,ELB1673,Surna,Midt,Mellom AS,SALFJORD AS,Datasenter,2025-12-28,2028-04-01,Hans Olav Ween,90
 26/03099,ELB1700,Viklandet TRA,Midt,Mellom AS,MAGNORA SCALE AVERØYA AS,Datasenter,2026-03-25,2028-01-01,Hans Olav Ween,94
-26/03114,ELB1824,Rød TRA,Telemark og Vestfold,Lede AS,Flekskraft AS,Annet forbruk,2024-11-14,2026-03-07,Geir Kåsa,20
-26/03116,ELB1806,Rød TRA,Telemark og Vestfold,Lede AS,Flekskraft AS,Annet forbruk,2024-11-14,2025-12-31,Geir Kåsa,5
+26/03114,ELB1824,Rød TRA,Telemark og Vestfold,Lede AS,Flekskraft AS,Batteri (uttak),2024-11-14,2026-03-07,Geir Kåsa,20
+26/03116,ELB1806,Rød TRA,Telemark og Vestfold,Lede AS,Flekskraft AS,Batteri (uttak),2024-11-14,2025-12-31,Geir Kåsa,5
 26/03123,ELB1490,Bjerkreim TRA,Sør Rogaland og Agder,Lnett AS,BIO JÆREN AS,Annet forbruk,2026-11-26,2027-04-01,Arne Utne,5
 26/03132,ELB1768,Grenland TRA,Telemark og Vestfold,Lede AS,FOSSEFALL AS,Datasenter,2025-12-01,2026-10-01,Geir Kåsa,1
 26/03165,ELB1826,Rød TRA,Telemark og Vestfold,Lede AS,LØVENSKIOLD-FOSSUM KRAFT DRIFT AS,Datasenter,2026-01-21,2027-10-01,Geir Kåsa,96
@@ -176,22 +176,22 @@
 26/03402,ELB1750,Sauda TRA,Bergen og Haugalandet,Fagne AS,MAGNORA ASA,Datasenter,2026-06-24,2027-10-01,Marte Klavenes,95
 26/03415,ELB2140,Bamble TRA,Telemark og Vestfold,Lede AS,BW VELORA AS,Datasenter,2026-05-06,2028-10-01,Geir Kåsa,96
 26/03432,ELB1787,Husnes TRA,Bergen og Haugalandet,Fagne AS,REIKNA AS,Datasenter,2026-05-19,2028-07-01,Marte Klavenes,50
-26/03438,ELB1977,Nea KRA/TRA,Midt,Tensio AS,ANEO VIND AS,Annet forbruk,2026-05-15,2029-04-01,Christopher Aarnseth Ruud,22
+26/03438,ELB1977,Nea KRA/TRA,Midt,Tensio AS,ANEO VIND AS,Batteri (uttak),2026-05-15,2029-04-01,Christopher Aarnseth Ruud,22
 26/03440,ELB2155,Namsos TRA,Midt,Tensio AS,MOWI ASA,Oppdrettsnæring,2026-04-22,2029-04-01,Christopher Aarnseth Ruud,10
 26/03504,ELB2317,Spanne TRA,Bergen og Haugalandet,Fagne AS,ATNORTH AS,Datasenter,2026-05-29,2029-04-01,Marte Klavenes,230
 26/03515,ELB2323,Ertsmyra TS TRA,Sør Rogaland og Agder,Glitre Nett AS,Uncap AS,Batteri (uttak),2026-05-28,2029-01-01,Arne Utne,150
-26/03520,ELB2279,Saurdal KRA/TRA,Bergen og Haugalandet,Fagne AS,Uncap AS,Annet forbruk,2026-03-02,2028-10-01,Marte Klavenes,80
+26/03520,ELB2279,Saurdal KRA/TRA,Bergen og Haugalandet,Fagne AS,Uncap AS,Batteri (uttak),2026-03-02,2028-10-01,Marte Klavenes,80
 26/03524,ELB930,Sima KRA/TRA,Bergen og Haugalandet,Indre Hordaland Kraftnett AS,EVINY HAVVIND 1 AS,Datasenter,2026-03-26,2029-01-01,Marte Klavenes,90
 26/03529,ELB2312,Lindås transformatorstasjon TRA,Bergen og Haugalandet,BKK AS,ARCEM DC 11 AS,Datasenter,2026-05-08,2031-04-01,Marte Klavenes,50
 26/03584,ELB2411,Midtfjellet KRA/TRA,Bergen og Haugalandet,Fagne AS,STATENS VEGVESEN,Transport,2026-05-07,2033-01-01,Marte Klavenes,9.01
 26/03611,ELB1746,Lindås transformatorstasjon TRA,Bergen og Haugalandet,BKK AS,FRAMO FLATØY AS,Petroleum,2026-08-18,2029-10-01,Marte Klavenes,30
 26/03630,ELB2416,Kvinesdal TRA,Sør Rogaland og Agder,Glitre Nett AS,ARCEM DC 13 AS,Datasenter,2026-05-27,2029-10-01,Arne Utne,15
 26/03656,ELB2523,Stølaheia TRA,Sør Rogaland og Agder,Lnett AS,SKRETTING AS,Industri,2026-07-29,2028-10-01,Arne Utne,5
-26/03662,ELB2509,Tveiten TRA,Telemark og Vestfold,Lede AS,HAFSLUND MAGNORA SOL AS,Annet forbruk,2026-04-29,2028-07-01,Geir Kåsa,20
+26/03662,ELB2509,Tveiten TRA,Telemark og Vestfold,Lede AS,HAFSLUND MAGNORA SOL AS,Batteri (uttak),2026-04-29,2028-07-01,Geir Kåsa,20
 26/03693,ELB2542,Ringerike TRA,Hallingdal og Ringerike,Glitre Nett AS,Bulk Data Centers AS,Datasenter,2026-06-08,2028-10-01,Heidi Hellesvik Ringstad,135
 26/03728,ELB2581,Usta KRA/TRA,Hallingdal og Ringerike,Føie,Hafslund Kraft AS,Annet forbruk,2026-07-02,2035-04-01,Heidi Hellesvik Ringstad,115
 26/03742,ELB2556,AY KVITFOSSEN TRA,Nord,Elmea AS,POLARFEED AS,Annet forbruk,2025-07-16,2031-01-01,Lars Erik Johansen,4.99
-26/03748,ELB2602,Grenland TRA,Telemark og Vestfold,Lede AS,Pyur Energy AS,Annet forbruk,2026-05-20,2028-07-01,Geir Kåsa,20
+26/03748,ELB2602,Grenland TRA,Telemark og Vestfold,Lede AS,Pyur Energy AS,Batteri (uttak),2026-05-20,2028-07-01,Geir Kåsa,20
 26/03769,ELB2528,Skaidi TRA,Nord,Lucerna AS,Equinor Asa,Petroleum,2025-02-24,2026-07-01,Lars Erik Johansen,30
 26/03802,ELB2645,Bamble TRA,Telemark og Vestfold,Lede AS,BW VELORA FJORD AS,Datasenter,2026-05-06,2029-04-01,Geir Kåsa,96
 26/03846,ELB2551,Fræna TRA,Midt,Elinett AS,NODC 100 AS,Datasenter,2026-05-29,2032-04-01,Hans Olav Ween,50
@@ -200,7 +200,7 @@
 26/03896,ELB2570,Flesaker TRA,Telemark og Vestfold,Glitre Nett AS,Fiskumparken C4 AS,Datasenter,2026-06-12,2029-01-01,Heidi Hellesvik Ringstad,350
 26/03926,ELB2745,Giskemo TRA,Sogn og Sunnmøre,Linja AS,FJORDCORE ÅLESUND AS,Datasenter,2026-06-30,2026-10-01,Hans Olav Ween,20
 26/03976,ELB2842,Surna,Midt,Mellom AS,NFH 260353 AS,Datasenter,2026-05-13,2027-04-01,Hans Olav Ween,30
-26/04004,ELB2670,Hamang TRA,"Oslo, Akershus og Østfold",Elvia As,ELVA AS,Annet forbruk,2026-07-06,2026-10-01,Karoline Josefine Gudbjerg,5
+26/04004,ELB2670,Hamang TRA,"Oslo, Akershus og Østfold",Elvia As,ELVA AS,Batteri (uttak),2026-07-06,2026-10-01,Karoline Josefine Gudbjerg,5
 26/04013,ELB2881,Grenland TRA,Telemark og Vestfold,Herøya Nett As,Nordic Electrofuel AS,Transport,2026-04-24,2029-01-01,Geir Kåsa,60
 26/04019,ELB2940,Sogndal TRA,Sogn og Sunnmøre,Sygnir AS,Vangsnes Datapark AS,Datasenter,2025-10-30,2031-01-01,Hans Olav Ween,90
 26/04080,ELB3022,Bamble TRA,Telemark og Vestfold,Lede AS,BW VELORA FJORD AS,Datasenter,2026-05-06,2029-07-01,Geir Kåsa,58
@@ -211,7 +211,7 @@
 26/04149,ELB3059,Sylling TRA,Hallingdal og Ringerike,Glitre Nett AS,Chemring Nobel AS,Industri,2026-06-29,2029-07-01,Heidi Hellesvik Ringstad,100
 26/04199,ELB3106,Vardal TRA,Innlandet,Elvia As,Raufoss Næringspark ANS,Annet forbruk,2026-06-02,2027-04-01,Karoline Josefine Gudbjerg,9
 26/04202,ELB3104,Vardal TRA,Innlandet,Elvia As,Raufoss Næringspark ANS,Transport,2026-11-04,2029-04-01,Karoline Josefine Gudbjerg,20
-26/04237,ELB3119,Follo TRA,"Oslo, Akershus og Østfold",Elvia As,Karmsund Group AS,Annet forbruk,2026-08-03,2027-07-01,Karoline Josefine Gudbjerg,25
+26/04237,ELB3119,Follo TRA,"Oslo, Akershus og Østfold",Elvia As,Karmsund Group AS,Batteri (uttak),2026-08-03,2027-07-01,Karoline Josefine Gudbjerg,25
 26/04291,ELB3220,Eidum TRA,Midt,Tensio AS,Verne Norway AS,Datasenter,2026-09-10,2030-01-01,Christopher Aarnseth Ruud,310
 26/04294,ELB3029,Lindås transformatorstasjon TRA,Bergen og Haugalandet,BKK AS,Equinor Asa,Petroleum,2026-06-25,2029-01-01,Marte Klavenes,40
 26/04359,ELB3254,Vardal TRA,Innlandet,Elvia As,Grønn 1 AS,Datasenter,2026-09-02,2030-01-01,Karoline Josefine Gudbjerg,650
